@@ -15,6 +15,9 @@ import { rehypeOptimizeImages } from './src/lib/rehype-optimize-images.mjs';
 
 // https://astro.build/config
 export default defineConfig({
+	// Astro 7 defaults to JSX-style whitespace stripping, which joins words
+	// around inline elements in this site's templates. Keep Astro 6 behavior.
+	compressHTML: true,
 	site: 'https://malcolmbastien.com',
 	base: '/',
 	integrations: [sitemap()],
