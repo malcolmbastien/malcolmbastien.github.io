@@ -56,7 +56,7 @@ const formatDate = (date: Date) => {
     <!-- Editorial Hero -->
     <section class="w-full max-w-[48rem] mx-auto px-margin-mobile md:px-0 pt-12 sm:pt-16 pb-16 sm:pb-24">
         <!-- Domain Context Tags -->
-        <div class="flex flex-wrap items-center gap-2 mb-8 sm:mb-10">
+        <div class="flex flex-wrap items-center gap-2 mb-10 sm:mb-14">
             {domainTags.map((tag) => (
                 <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-body-sm text-text-secondary bg-surface-subtle border border-border-hover shadow-xs">
                     {tag}
@@ -67,7 +67,7 @@ const formatDate = (date: Date) => {
         <!-- Editorial Lead Statement -->
         <div class="space-y-6">
             <h1 class="font-display text-display-mobile md:text-display text-text-primary text-balance">
-                Helping organizations navigate complexity to enable business agility &amp; <span class="italic text-accent-flow font-display underline decoration-accent-flow decoration-[0.06em] underline-offset-[0.15em]">flow.</span>
+                Helping organizations navigate complexity to enable business agility &amp; <span class="italic text-accent-flow font-display">flow.</span>
             </h1>
             <div class="flex items-center gap-5 max-w-[42rem]">
                 <Image
@@ -141,8 +141,9 @@ const formatDate = (date: Date) => {
                             )}
                         </div>
                         <h3 class="font-headline-md text-headline-md text-text-primary group-hover:text-accent-flow transition-colors">
-                            <a class="focus:outline-none" href={`/notes/${note.id.replace(".md", "")}`}>
+                            <a class="focus:outline-none after:absolute after:inset-0" href={`/notes/${note.id.replace(".md", "")}`}>
                                 {note.data.title}
+                                <span aria-hidden="true" class="material-symbols-outlined align-[-0.15em] ml-2 text-[0.85em] text-text-muted opacity-0 transition-all duration-200 group-hover:translate-x-0.5 group-hover:opacity-100 group-focus-within:opacity-100">arrow_forward</span>
                             </a>
                         </h3>
                         {note.data.summary && (
@@ -150,12 +151,6 @@ const formatDate = (date: Date) => {
                                 {note.data.summary}
                             </p>
                         )}
-                        <div class="mt-6 pt-2">
-                            <a class="inline-flex items-center gap-2 font-label-caps text-label-caps uppercase tracking-wider text-text-primary group-hover:text-accent-flow transition-colors" href={`/notes/${note.id.replace(".md", "")}`}>
-                                <span>Read Article</span>
-                                <span class="material-symbols-outlined text-[16px] transition-transform group-hover:translate-x-1">arrow_forward</span>
-                            </a>
-                        </div>
                     </article>
                 );
             })}
@@ -192,8 +187,9 @@ const formatDate = (date: Date) => {
                             )}
                         </div>
                         <h3 class="font-headline-md text-headline-md text-text-primary group-hover:text-accent-flow transition-colors">
-                            <a class="focus:outline-none" href={`/notes/${note.id.replace(".md", "")}`}>
+                            <a class="focus:outline-none after:absolute after:inset-0" href={`/notes/${note.id.replace(".md", "")}`}>
                                 {note.data.title}
+                                <span aria-hidden="true" class="material-symbols-outlined align-[-0.15em] ml-2 text-[0.85em] text-text-muted opacity-0 transition-all duration-200 group-hover:translate-x-0.5 group-hover:opacity-100 group-focus-within:opacity-100">arrow_forward</span>
                             </a>
                         </h3>
                         {note.data.summary && (
@@ -201,12 +197,6 @@ const formatDate = (date: Date) => {
                                 {note.data.summary}
                             </p>
                         )}
-                        <div class="mt-6 pt-2">
-                            <a class="inline-flex items-center gap-2 font-label-caps text-label-caps uppercase tracking-wider text-text-primary group-hover:text-accent-flow transition-colors" href={`/notes/${note.id.replace(".md", "")}`}>
-                                <span>Read Article</span>
-                                <span class="material-symbols-outlined text-[16px] transition-transform group-hover:translate-x-1">arrow_forward</span>
-                            </a>
-                        </div>
                     </article>
                 );
             })}
